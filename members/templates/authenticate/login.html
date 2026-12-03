@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    {% load static %}
+    <link rel="stylesheet" type="text/css" href="{% static 'css/login.css' %}">
+ 
+    <script>
+        function goBack() {
+            window.location.href = "{% url 'index' %}";
+        }
+    </script>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Poppins", sans-serif;
+        }
+
+        :root {
+            --main-color: #FFA500; /* Orange color */
+        }
+
+        body {
+            background-color: #f9f9f9;
+            background: linear-gradient(to right, #f9f9f9, #ffffff);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        .container {
+            background: #fff;
+            width: 600px;
+            padding: 2rem;
+            border-radius: 15px;
+            box-shadow: 0 20px 35px rgba(0, 0, 0, 0.1);
+        }
+
+        form {
+            margin: 0 2rem;
+        }
+
+        .form-title {
+            font-size: 2.5rem;
+            font-weight: bold;
+            text-align: center;
+            padding: 1.5rem;
+            margin-bottom: 1rem;
+            color: var(--main-color);
+        }
+
+        .input-group {
+            margin-bottom: 1.5rem;
+            position: relative;
+        }
+
+        .input-group i {
+            position: absolute;
+            left: 0;
+            top: 15px;
+            color: var(--main-color);
+            font-size: 1.2rem;
+        }
+
+        input {
+            width: 100%;
+            padding: 10px 0 10px 30px;
+            font-size: 1rem;
+            border: none;
+            border-bottom: 2px solid #ddd;
+            outline: none;
+            transition: border-color 0.3s;
+        }
+
+        input:focus {
+            border-bottom-color: var(--main-color);
+        }
+
+        label {
+            position: absolute;
+            top: 15px;
+            left: 30px;
+            font-size: 1rem;
+            color: #999;
+            transition: all 0.3s ease;
+        }
+
+        input:focus ~ label,
+        input:not(:placeholder-shown) ~ label {
+            top: -10px;
+            font-size: 0.8rem;
+            color: var(--main-color);
+        }
+
+        .btn {
+            width: 100%;
+            padding: 12px;
+            font-size: 1.2rem;
+            background-color: var(--main-color);
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: background-color 0.3s;
+            margin-bottom: 1rem;
+        }
+
+        .btn:hover {
+            background-color: #e59400; /* Darker orange on hover */
+        }
+
+        .go-back-btn {
+            background-color: var(--main-color); /* Orange background */
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 16px;
+            padding: 10px;
+            width: 100%;
+            margin-bottom: 10px;
+            transition: background-color 0.3s;
+        }
+
+        .go-back-btn:hover {
+            background-color: #e59400; /* Darker orange on hover */
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1 class="form-title">Login</h1>
+        <form method="post" action="{% url 'login' %}">
+            {% csrf_token %}
+            <div class="input-group">
+                <i class="fas fa-user"></i>
+                <input type="text" name="username" id="username" placeholder=" " required>
+                <label for="username">Username</label>
+            </div>
+            <div class="input-group">
+                <i class="fas fa-lock"></i>
+                <input type="password" name="password" id="password" placeholder=" " required>
+                <label for="password">Password</label>
+            </div>
+            <input type="submit" class="btn" value="Log In" name="login">
+            <button type="button" class="go-back-btn" onclick="goBack()">Go Back</button>
+        </form>
+    </div>
+</body>
+</html>

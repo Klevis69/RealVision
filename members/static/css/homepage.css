@@ -1,0 +1,121 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  background-image: url('https://c0.wallpaperflare.com/preview/677/401/219/indoors-furniture-room-window.jpg');
+  /* Add the URL of your background image here */
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  color: #333; /* Darker text color */
+}
+
+:root {
+  --main-color: #fe5b3d;
+  --green-color: #28a745;
+}
+
+.container {
+  background-color: rgba(255, 255, 255, 0.9); /* Slightly transparent white background */
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  max-width: 95%; /* Adjusted max-width for responsiveness */
+  width: 100%;
+  text-align: center; /* Center-align text in the container */
+}
+
+.fa-home {
+  font-size: 3rem; /* Increase the icon size */
+  color: var(--main-color);
+  margin-bottom: 10px; /* Space between the icon and the heading */
+}
+
+.btn-custom {
+  color: #fff;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+  margin-right: 10px; /* Space between buttons */
+}
+
+.btn-add-house,
+.btn-update {
+  background-color: var(--green-color); /* Use the same green color variable */
+}
+
+.btn-add-house:hover,
+.btn-update:hover {
+  background-color: #218838; /* Darker green on hover */
+}
+
+.btn-logout {
+  background-color: var(--main-color); /* Orange color */
+}
+
+.btn-logout:hover {
+  background-color: #d04a31; /* Darker orange on hover */
+}
+
+.btn-delete {
+  background-color: var(--main-color); /* Orange color */
+}
+
+.btn-delete:hover {
+  background-color: #d04a31; /* Darker orange on hover */
+}
+
+
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+th, td {
+  padding: 10px;
+  text-align: center;
+  border-bottom: 1px solid #ddd;
+}
+
+th {
+  background-color: #f2f2f2;
+}
+
+td:nth-child(even) {
+  background-color: #f9f9f9; /* Alternating row colors */
+}
+
+td a {
+  text-decoration: none;
+  color: #007bff;
+  margin-right: 10px;
+}
+
+td a:hover {
+  text-decoration: underline;
+}
+
+.btn {
+  color: #fff;
+  border: none;
+  padding: 5px 10px;
+  border-radius: 3px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.btn:hover {
+  filter: brightness(85%); /* Slightly reduce brightness on hover for all buttons */
+}
+
+.photos-icon {
+  color: #28a745; /* Green color for photos icon */
+  margin-left: 5px;
+}

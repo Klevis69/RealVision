@@ -1,0 +1,191 @@
+
+.about-section {
+  padding: 50px;
+  text-align: center;
+  background: linear-gradient(to top right, #5dff18, #525252);
+  color: rgb(255, 255, 255);
+}
+.about-section h1{
+  color: rgb(255, 255, 255);
+}
+.text-section {
+          width: 80%; 
+          margin: 80px auto; 
+          text-align: center;
+      }
+      .nav-bar {
+margin-top: 0px;
+}
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+  .property-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 20px;
+  }
+
+  .property-col {
+    flex: 1 1 calc(33.333% - 20px);
+    max-width: calc(33.333% - 20px);
+  }
+
+  .property-item {
+    border: 1px solid #e0e0e0;
+    border-radius: 10px;
+    overflow: hidden;
+    background-color: white;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+  }
+
+  .property-item:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+  }
+
+  .property-img-wrapper {
+    position: relative;
+    overflow: hidden;
+  }
+
+  .property-img {
+    width: 100%;
+    height: auto;
+    display: block;
+  }
+
+  .property-status {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    background-color: #0fb330;
+    color: white;
+    padding: 5px 10px;
+    border-radius: 5px;
+  }
+
+  .property-type {
+    position: absolute;
+    bottom: 10px;
+    left: 10px;
+    background-color: white;
+    color: #0fb330;
+    padding: 5px 10px;
+    border-radius: 5px;
+  }
+
+  .property-details {
+    padding: 20px;
+  }
+
+  .property-price {
+    color: #0fb330;
+    margin-bottom: 10px;
+  }
+
+  .property-title {
+    display: block;
+    font-size: 1.2em;
+    color: black;
+    margin-bottom: 10px;
+    text-decoration: none;
+    transition: color 0.3s ease;
+  }
+
+  .property-title:hover {
+    color: #0fb330;
+  }
+
+  .property-location {
+    font-size: 0.9em;
+    color: #555;
+  }
+
+  .property-icon {
+    margin-right: 5px;
+    color: #0fb330;
+  }
+
+  .property-features {
+    display: flex;
+    border-top: 1px solid #e0e0e0;
+  }
+
+  .property-feature {
+    flex: 1;
+    text-align: center;
+    padding: 10px;
+    border-right: 1px solid #e0e0e0;
+    font-size: 0.9em;
+  }
+
+  .property-feature:last-child {
+    border-right: none;
+  }
+
+  .property-appointment {
+    text-align: center;
+    padding: 20px;
+    border-top: 1px solid #e0e0e0;
+  }
+
+  .appointment-btn {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: #0fb330;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+  }
+
+  .appointment-btn:hover {
+    background-color: #0056b3;
+    color: white;
+  }
+
+  @media (max-width: 768px) {
+    .property-col {
+        flex: 1 1 calc(50% - 20px);
+        max-width: calc(50% - 20px);
+    }
+  }
+
+  @media (max-width: 576px) {
+    .property-col {
+        flex: 1 1 100%;
+        max-width: 100%;
+    }
+  }
+
+  .form-row {
+    margin-bottom: 20px; /* Adjust margin as needed */
+}
+
+.form-row label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+.form-row .input-display {
+    padding: 10px;
+    background-color: #f8f9fa; /* Light grey background */
+    border: 1px solid #ced4da; /* Grey border */
+    border-radius: 5px;
+}
+
+.form-row input[type="text"] {
+    width: 100%; /* Full width */
+    border: none;
+    background: none;
+    color: #495057; /* Dark grey text */
+    font-size: 16px;
+}

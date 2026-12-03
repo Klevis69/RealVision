@@ -1,0 +1,370 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <title>index</title>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <meta content="" name="keywords">
+    <meta content="" name="description">
+
+    {% load static %}
+    <!-- Favicon -->
+    <link href="{% static 'img/favicon.ico' %}" rel="icon">
+
+    <!-- Google Web Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;600&family=Inter:wght@700;800&display=swap" rel="stylesheet">
+    
+    <!-- Icon Font Stylesheet -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.4.1/font/bootstrap-icons.css" rel="stylesheet">
+
+    <!-- Libraries Stylesheet -->
+    <link href="{% static 'lib/animate/animate.min.css' %}" rel="stylesheet">
+    <link href="{% static 'lib/owlcarousel/assets/owl.carousel.min.css' %}" rel="stylesheet">
+
+    <!-- Customized Bootstrap Stylesheet -->
+    <link href="{% static 'css/bootstrap.min.css' %}" rel="stylesheet">
+
+    <!-- Template Stylesheet -->
+    <link rel="stylesheet" type="text/css" href="{% static 'css/index.css' %}">
+    <link rel="stylesheet" type="text/css" href="{% static 'css/style.css' %}" >
+    <style>
+        .about-btn {
+    margin-top: 20px;
+    display: inline-block;
+    padding: 15px 30px;
+    background-color: #0fb330; /* Green background */
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: background-color 0.3s ease; /* Smooth transition */
+}
+
+.about-btn:hover {
+    background-color: #078d22; 
+    color: white;
+}
+
+    </style>
+</head>
+
+<body>
+    {% block content %}
+    <div class="container-xxl bg-white p-0">
+
+        <!-- Navbar Start -->
+        <div class="container-fluid nav-bar bg-transparent">
+            <nav class="navbar navbar-expand-lg bg-white navbar-light py-0 px-4">
+                <a href="{% url 'homepage' %}" class="navbar-brand d-flex align-items-center text-center">
+                    <h1 class="m-0 text-primary"><span style="color: #0fb330">Real</span><span style="color: black;">Vision</span></h1>
+                </a>
+                <button type="button" class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navbarCollapse">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarCollapse">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item">
+                            <a href="{% url 'index' %}" class="nav-link active">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="{% url 'about' %}" class="nav-link">About</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="{% url 'property' %}" class="nav-link">Property</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="{% url 'contact' %}" class="nav-link">Contact</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="{% url 'appointment' %}" class="nav-link">Appointment</a>
+                        </li>
+                        <li class="nav-item d-lg-none">
+                            <a href="{% url 'login' %}" class="btn btn-primary px-3 w-100 mb-2">Log in</a>
+                        </li>
+                        <li class="nav-item d-lg-none">
+                            <button type="button" class="btn btn-secondary px-3 w-100" onclick="goBack()">Go Back</button>
+                        </li>
+                    </ul>
+                    <a href="{% url 'login' %}" class="btn btn-primary px-3 d-none d-lg-inline-flex ms-3">Log in</a>
+                </div>
+            </nav>
+        </div>
+
+        <script>
+            function goBack() {
+                // Toggle the collapse state of the navbar
+                var navbarCollapse = document.getElementById('navbarCollapse');
+                var bsCollapse = new bootstrap.Collapse(navbarCollapse);
+                bsCollapse.toggle();
+            }
+        </script>
+        <!-- Navbar End -->
+
+        <!-- Header Start -->
+        <div class="header">
+            <div class="header-content">
+                <div class="header-text">
+                    <h1>Find A <span class="highlight">Perfect Home</span> To Live With Your Family</h1>
+                    <p>Discover the perfect blend of comfort and luxury in our exquisite selection of homes. Experience unparalleled elegance and sophistication tailored to your lifestyle.</p>
+                    <a href="{% url 'property' %}" class="btn">Get Started</a>
+                </div>
+                <div class="header-carousel">
+                    <img src="{% static 'img/carousel-1.jpg' %}" alt="Carousel Image">
+                </div>
+            </div>
+        </div>
+        <!-- Header End -->
+
+        <div class="container-xxl py-5">
+            <div class="container">
+                <div class="text-center mx-auto mb-5 wow fadeInUp" data-wow-delay="0.1s" style="max-width: 600px;">
+                    <h1 class="mb-3">Property Types</h1>
+                    <p>You can find all kinds of properties right here at our website.</p>
+                </div>
+                <div class="row g-4">
+                    <div class="col-lg-3 col-sm-6 wow fadeInUp" data-wow-delay="0.1s">
+                        <a class="cat-item d-block bg-light text-center rounded p-3" href="#">
+                            <div class="rounded p-4">
+                                <div class="icon mb-3">
+                                    <img class="img-fluid" src="{% static 'img/icon-apartment.png' %}" alt="Icon">
+                                </div>
+                                <h6>Apartment</h6>
+                            </div>
+                        </a>
+                    </div>
+                    <div class="col-lg-3 col-sm-6 wow fadeInUp" data-wow-delay="0.3s">
+                        <a class="cat-item d-block bg-light text-center rounded p-3" href="#">
+                            <div class="rounded p-4">
+                                <div class="icon mb-3">
+                                    <img class="img-fluid" src="{% static 'img/icon-villa.png' %}" alt="Icon">
+                                </div>
+                                <h6>House</h6>
+                            </div>
+                        </a>
+                    </div>
+                    <div class="col-lg-3 col-sm-6 wow fadeInUp" data-wow-delay="0.5s">
+                        <a class="cat-item d-block bg-light text-center rounded p-3" href="#">
+                            <div class="rounded p-4">
+                                <div class="icon mb-3">
+                                    <img class="img-fluid" src="{% static 'img/icon-condominium.png' %}" alt="Icon">
+                                </div>
+                                <h6>Condo</h6>
+                            </div>
+                        </a>
+                    </div>
+                    <div class="col-lg-3 col-sm-6 wow fadeInUp" data-wow-delay="0.7s">
+                        <a class="cat-item d-block bg-light text-center rounded p-3" href="#">
+                            <div class="rounded p-4">
+                                <div class="icon mb-3">
+                                    <img class="img-fluid" src="{% static 'img/icon-luxury.png' %}" alt="Icon">
+                                </div>
+                                <h6>Villa</h6>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+<!-- About Section Start -->
+<div class="about-section">
+    <div class="about-container">
+        <div class="about-row">
+            <div class="about-img-container">
+                <div class="about-img-wrapper">
+                    <img class="about-img" src="{% static 'img/about.jpg' %}" alt="About Us Image">
+                </div>
+            </div>
+            <div class="about-text-container">
+                <h1 class="about-title">#1 Place To Find The Perfect Property</h1>
+                <p class="about-description">Discover a wide range of properties that perfectly fit your lifestyle and budget. Our expert team is dedicated to helping you find your dream home with ease and confidence.</p>
+                <div class="about-list">
+                    <div class="about-list-item">
+                        <i class="fas fa-check-circle text-primary"></i>
+                        <span class="about-list-text">Wide Range of Properties</span>
+                    </div>                            
+                    <div class="about-list-item">
+                        <i class="fas fa-check-circle text-primary"></i>
+                        <span class="about-list-text">Expert Real Estate Agents</span>
+                    </div>
+                    <div class="about-list-item">
+                        <i class="fas fa-check-circle text-primary"></i>
+                        <span class="about-list-text">Satisfied Clients Worldwide</span>
+                    </div>
+                </div>
+                <a href="{% url 'about' %}" class="about-btn">Learn More</a>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- About Section End -->
+
+
+        
+        <!-- property_list.html -->
+<div class="container-xxl py-5">
+    <div class="container">
+        <div class="text-center mx-auto mb-5" style="max-width: 600px;">
+            <h1 class="mb3">Property Listing</h1>
+            <p>You can find all kinds of properties right here at our website.</p>
+        </div>
+        <div class="row g-4">
+            {% for house in houses %}
+                {% if forloop.counter <= 3 %} {# Limit to three houses #}
+                <div class="col-lg-4 col-md-6">
+                    <div class="property-item rounded overflow-hidden">
+                        <div class="position-relative overflow-hidden">
+                            <a href="#">
+                                {% if house.photos %}
+                                    <img class="img-fluid" src="{{ house.photos.url }}" alt="House Image">
+                                {% else %}
+                                    <img class="img-fluid" src="{% static 'img/default-house.jpg' %}" alt="Default Image">
+                                {% endif %}
+                            </a>
+                            <div class="bg-primary rounded text-white position-absolute start-0 top-0 m-4 py-1 px-3">{{ house.market }}</div>
+                            <div class="bg-white rounded-top text-primary position-absolute start-0 bottom-0 mx-4 pt-1 px-3">{{ house.type }}</div>
+                        </div>
+                        <div class="p-4 pb-0">
+                            <h5 class="text-primary mb-3">${{ house.price }}</h5>
+                            <a class="d-block h5 mb-2" href="#">{{ house.address }}</a>
+                            <p><i class="fa fa-map-marker-alt text-primary me-2"></i>{{ house.city }}</p>
+                        </div>
+                        <div class="d-flex border-top">
+                            <small class="flex-fill text-center border-end py-2"><i class="fa fa-ruler-combined text-primary me-2"></i>{{ house.size }} m²</small>
+                            <small class="flex-fill text-center border-end py-2"><i class="fa fa-bed text-primary me-2"></i>{{ house.bedrooms }}</small>
+                            <small class="flex-fill text-center py-2"><i class="fa fa-bath text-primary me-2"></i>{{ house.bathrooms }}</small>
+                        </div>
+                        <div class="text-center mt-3 mb-3">
+                            <a href="{% url 'appointment' house.id %}" class="btn" style="background-color: #078d22; color: white">Make Appointment</a>
+                        </div>                     
+                    </div>
+                </div>
+                {% endif %}
+            {% endfor %}
+        </div>
+        <!-- "See More" Button -->
+        {% if houses|length > 3 %}
+        <div class="text-center mt-4">
+            <a href="{% url 'property' %}" class="btn btn-primary">See More Options...</a>
+        </div>
+        {% endif %}
+    </div>
+</div>
+
+<!-- Property List End -->
+
+
+        
+    <!-- Footer Start -->
+    <div class="container-fluid bg-dark text-white-50 footer pt-5 mt-5 wow fadeIn" data-wow-delay="0.1s">
+        <div class="container py-5">
+            <div class="row g-5">
+                <div class="col-lg-3 col-md-6 mx-auto">
+                    <h5 class="text-white mb-4">Get In Touch</h5>
+                    <p class="mb-2"><i class="fa fa-map-marker-alt me-3"></i>Rruga 5 maji, Tirane</p>
+                    <p class="mb-2"><i class="fa fa-phone-alt me-3"></i>069 99 99 999</p>
+                    <p class="mb-2"><i class="fa fa-envelope me-3"></i>RealVision@example.com</p>
+                    <div class="d-flex pt-2">
+                        <a class="btn btn-outline-light btn-social" href=""><i class="fab fa-twitter"></i></a>
+                        <a class="btn btn-outline-light btn-social" href=""><i class="fab fa-facebook-f"></i></a>
+                        <a class="btn btn-outline-light btn-social" href=""><i class="fab fa-youtube"></i></a>
+                        <a class="btn btn-outline-light btn-social" href=""><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6 mx-auto">
+                    <h5 class="text-white mb-4">Quick Links</h5>
+                    <a class="btn btn-link text-white-50" href="{% url 'index' %}">Home</a>
+                    <a class="btn btn-link text-white-50" href="{% url 'about' %}">About</a>
+                    <a class="btn btn-link text-white-50" href="{% url 'property' %}">Property</a>
+                    <a class="btn btn-link text-white-50" href="{% url 'contact' %}">Contact</a>
+                    <a class="btn btn-link text-white-50" href="{% url 'appointment' %}">Appointment</a>
+                    <a class="btn btn-link text-white-50" href="{% url 'login' %}">Login</a> <!-- Update this link if needed -->
+                </div>
+                <div class="col-lg-3 col-md-6 mx-auto">
+                    <h5 class="text-white mb-4">Newsletter</h5>
+                    <p>Subscribe to our newsletter so you don't miss a thing.</p>
+                    <form id="newsletter-form" action="{% url 'newsletter_signup' %}" method="POST">
+                        {% csrf_token %}
+                        <div class="position-relative mx-auto" style="max-width: 400px;">
+                            <input class="form-control bg-transparent w-100 py-3 ps-4 pe-5" type="email" name="email" placeholder="Your email" required>
+                            <button type="submit" class="btn btn-primary py-2 position-absolute top-0 end-0 mt-2 me-2">SignUp</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Footer End -->
+
+    <!-- Popup Modal -->
+    <div class="modal fade" id="messageModal" tabindex="-1" role="dialog" aria-labelledby="messageModalLabel" aria-hidden="true">
+      <div class="modal-dialog" role="document">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title" id="messageModalLabel">Newsletter Subscription</h5>
+          </div>
+          <div class="modal-body" id="modalMessage">
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Include jQuery -->
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+    <!-- Include Bootstrap JS -->
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+    <script>
+    document.getElementById('newsletter-form').addEventListener('submit', function(event) {
+        event.preventDefault();
+        var form = event.target;
+        var formData = new FormData(form);
+
+        fetch(form.action, {
+            method: 'POST',
+            body: formData,
+            headers: {
+                'X-CSRFToken': form.querySelector('[name=csrfmiddlewaretoken]').value
+            }
+        })
+        .then(response => response.json())
+        .then(data => {
+            document.getElementById('modalMessage').innerText = data.message;
+            $('#messageModal').modal('show');
+
+            // Auto-close the modal after 3 seconds
+            setTimeout(function() {
+                $('#messageModal').modal('hide');
+            }, 3000);
+
+            // Clear the email input field
+            form.reset();
+        })
+        .catch(error => {
+            console.error('Error:', error);
+        });
+    });
+    </script>
+
+
+        <!-- Back to Top -->
+        <a href="#" class="btn btn-lg btn-primary btn-lg-square back-to-top"><i class="bi bi-arrow-up"></i></a>
+    </div>
+
+    <!-- JavaScript Libraries -->
+    <script src="https://code.jquery.com/jquery-3.4.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="{% static 'lib/wow/wow.min.js' %}"></script>
+    <script src="{% static 'lib/easing/easing.min.js' %}"></script>
+    <script src="{% static 'lib/waypoints/waypoints.min.js' %}"></script>
+    <script src="{% static 'lib/owlcarousel/owl.carousel.min.js' %}"></script>
+
+    <!-- Template Javascript -->
+    <script src="{% static 'js/main.js' %}"></script>
+    {% endblock %}
+</body>
+
+</html>

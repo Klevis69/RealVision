@@ -1,0 +1,471 @@
+/* Resetting default margin and padding */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Custom styles for category items */
+.container-xxl {
+  background-color: #f8f9fa; /* Light grey background */
+  padding: 40px 0; /* Adjust padding as needed */
+}
+
+.container {
+  max-width: 1200px; /* Adjust container width */
+  margin: auto;
+}
+
+.text-center {
+  text-align: center;
+}
+
+.mb-5 {
+  margin-bottom: 3rem; /* Adjust margin as needed */
+}
+
+.row {
+  display: flex; /* Use flexbox for row layout */
+  flex-wrap: wrap; /* Allow items to wrap to next line if needed */
+  margin-left: -15px;
+  margin-right: -15px;
+}
+
+.col-lg-3,
+.col-sm-6 {
+  flex: 0 0 25%; /* Four columns on larger screens */
+  max-width: 25%;
+  padding-left: 15px;
+  padding-right: 15px;
+}
+
+.cat-item {
+  display: block;
+  text-decoration: none;
+  background-color: #fff; /* White background */
+  color: #333; /* Text color */
+  border-radius: 10px; /* Rounded corners */
+  transition: all 0.3s ease; /* Smooth hover transition */
+  height: 100%; /* Ensure items have equal height */
+  padding: 20px; /* Padding inside each item */
+}
+
+.cat-item:hover {
+  box-shadow: 0px 0px 15px rgba(0, 185, 142, 0.3); /* Green shadow on hover */
+}
+
+.rounded {
+  border-radius: 10px; /* Rounded corners */
+  background-color: inherit; /* Inherit background color */
+  padding: 20px; /* Padding inside each item */
+}
+
+.icon {
+  margin-bottom: 1rem; /* Spacing between icon and text */
+}
+
+.img-fluid {
+  max-width: 100%; /* Responsive image size */
+  height: auto;
+}
+
+h6 {
+  font-size: 1.2rem; /* Adjust heading font size */
+  margin-bottom: 0; /* Remove default margin */
+}
+
+/* Media query for responsiveness on small devices */
+@media (max-width: 767px) {
+  .col-lg-3,
+  .col-sm-6 {
+    flex: 0 0 50%; /* Two columns per row on small screens */
+    max-width: 50%;
+    padding-left: 15px;
+    padding-right: 15px;
+  }
+}
+
+
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Container */
+.header {
+  width: 100%;
+  background-color: white;
+  padding: 0;
+}
+
+.header-content {
+  display: flex;
+  flex-direction: column-reverse;
+  align-items: center;
+  text-align: center;
+  padding: 20px;
+}
+
+.header-text {
+  padding: 20px;
+  margin-top: 40px;
+}
+
+.header-text h1 {
+  font-size: 2.5em;
+  margin-bottom: 20px;
+}
+
+.header-text .highlight {
+  color: #0fb330;
+}
+
+.header-text p {
+  margin-bottom: 20px;
+}
+
+.header-text .btn {
+  display: inline-block;
+  padding: 15px 30px;
+  background-color: #0fb330;
+  color: white;
+  text-decoration: none;
+  border-radius: 5px;
+  transition: background-color 0.3s ease;
+}
+
+.header-text .btn:hover {
+  background-color: #0fb330; /* Adjust as needed */
+}
+
+@media (min-width: 768px) {
+  .header-content {
+      flex-direction: row;
+      text-align: left;
+  }
+
+  .header-text {
+      padding: 50px;
+      margin-top: 0;
+      width: 50%;
+  }
+
+  .header-carousel {
+      width: 50%;
+  }
+  
+  .header-carousel img {
+      display: block; /* Ensure image is visible on larger screens */
+      width: 100%;
+      height: auto;
+  }
+}
+
+@media (max-width: 767px) {
+  .header-carousel {
+      display: none; /* Hide the carousel for small devices */
+  }
+}
+
+/* General reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* About Section Styling */
+.about-section {
+  width: 100%;
+  padding: 50px 0;
+  background-color: #f9f9f9;
+}
+
+.about-container {
+  width: 90%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.about-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 20px;
+}
+
+.about-img-container, .about-text-container {
+  flex: 1;
+}
+
+.about-img-wrapper {
+  position: relative;
+  overflow: hidden;
+  padding: 20px 0;
+}
+
+.about-img {
+  width: 100%;
+  height: auto;
+}
+
+.about-title {
+  font-size: 2.5em;
+  margin-bottom: 20px;
+}
+
+.about-description {
+  margin-bottom: 20px;
+}
+
+.about-feature {
+  margin-bottom: 10px;
+  font-size: 1.1em;
+}
+
+.about-icon {
+  color: #0fb330;
+  margin-right: 10px;
+}
+
+.about-button {
+  display: inline-block;
+  padding: 15px 30px;
+  background-color: #0fb330;
+  color: white;
+  text-decoration: none;
+  border-radius: 5px;
+  transition: background-color 0.3s ease;
+  margin-top: 20px;
+}
+
+.about-button:hover {
+  background-color: #0056b3; /* Adjust as needed */
+}
+
+@media (max-width: 768px) {
+  .about-row {
+      flex-direction: column;
+  }
+
+  .about-img-wrapper {
+      padding: 20px 0;
+  }
+}
+
+/* General reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Container for property items */
+.property-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  padding: 20px;
+}
+
+/* Property Item Styling */
+.property-col {
+  flex: 1 1 calc(33.333% - 20px); /* Flex-grow: 1, flex-shrink: 1, and basis: calc(33.333% - 20px) */
+  max-width: calc(33.333% - 20px); /* Ensure it doesn't grow beyond this width */
+}
+
+.property-item {
+  border: 1px solid #e0e0e0;
+  border-radius: 10px;
+  overflow: hidden;
+  background-color: white;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.property-item:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+}
+
+.property-img-wrapper {
+  position: relative;
+  overflow: hidden;
+}
+
+.property-img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.property-status {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  background-color: #0fb330; /* Adjust as needed */
+  color: white;
+  padding: 5px 10px;
+  border-radius: 5px;
+}
+
+.property-type {
+  position: absolute;
+  bottom: 10px;
+  left: 10px;
+  background-color: white;
+  color: #0fb330; /* Adjust as needed */
+  padding: 5px 10px;
+  border-radius: 5px;
+}
+
+.property-details {
+  padding: 20px;
+}
+
+.property-price {
+  color: #0fb330; /* Adjust as needed */
+  margin-bottom: 10px;
+}
+
+.property-title {
+  display: block;
+  font-size: 1.2em;
+  color: black;
+  margin-bottom: 10px;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.property-title:hover {
+  color: #0fb330; /* Adjust as needed */
+}
+
+.property-location {
+  font-size: 0.9em;
+  color: #555;
+}
+
+.property-icon {
+  margin-right: 5px;
+  color: #0fb330; /* Adjust as needed */
+}
+
+.property-features {
+  display: flex;
+  border-top: 1px solid #e0e0e0;
+}
+
+.property-feature {
+  flex: 1;
+  text-align: center;
+  padding: 10px;
+  border-right: 1px solid #e0e0e0;
+  font-size: 0.9em;
+}
+
+.property-feature:last-child {
+  border-right: none;
+}
+
+.property-appointment {
+  text-align: center;
+  padding: 20px;
+  border-top: 1px solid #e0e0e0;
+}
+
+.appointment-btn {
+  display: inline-block;
+  padding: 10px 20px;
+  background-color: #0fb330; /* Adjust as needed */
+  color: white;
+  text-decoration: none;
+  border-radius: 5px;
+  transition: background-color 0.3s ease;
+}
+
+.appointment-btn:hover {
+  background-color: #0056b3; /* Adjust as needed */
+  color: white;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .property-col {
+      flex: 1 1 calc(50% - 20px); /* 2 items per row on small screens */
+      max-width: calc(50% - 20px);
+  }
+}
+
+@media (max-width: 576px) {
+  .property-col {
+      flex: 1 1 100%; /* 1 item per row on extra small screens */
+      max-width: 100%;
+  }
+}
+
+.custom-section {
+  background-color: #f8f9fa;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 0 20px rgba(0, 185, 142, 0.3); /* Green shadow */
+  margin-top: 100px; /* Margin top */
+  margin-bottom: 100px; /* Margin bottom */
+}
+
+.custom-card {
+  background-color: #ffffff;
+  border-radius: 10px;
+  padding: 20px;
+  box-shadow: 0 0 10px rgba(0, 185, 142, 0.1); /* Lighter green shadow for card */
+}
+
+.custom-card-inner {
+  display: flex;
+  align-items: center;
+}
+
+.custom-row {
+  display: flex;
+  align-items: center;
+}
+
+.custom-col-6 {
+  flex: 0 0 50%;
+  max-width: 50%;
+}
+
+.custom-img {
+  max-width: 100%;
+  border-radius: 10px;
+}
+
+.custom-content {
+  padding: 20px;
+}
+
+.custom-title {
+  font-size: 28px;
+  margin-bottom: 20px;
+}
+
+.custom-btn {
+  display: inline-block;
+  padding: 12px 24px;
+  background-color: #007bff;
+  color: #ffffff;
+  text-decoration: none;
+  border-radius: 5px;
+  transition: background-color 0.3s ease;
+}
+
+.custom-btn:hover {
+  background-color: #0056b3;
+  color: white;
+}
+
+

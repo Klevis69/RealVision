@@ -1,0 +1,17 @@
+.about-section {
+  padding: 50px;
+  text-align: center;
+  background: linear-gradient(to top right, #5dff18, #525252);
+  color: rgb(255, 255, 255);
+}
+.about-section h1{
+  color: rgb(255, 255, 255);
+}
+.text-section {
+          width: 80%; 
+          margin: 80px auto; 
+          text-align: center;
+      }
+      .nav-bar {
+margin-top: 0px;
+}
